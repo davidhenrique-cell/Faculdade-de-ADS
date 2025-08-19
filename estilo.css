@@ -1,0 +1,27 @@
+.quadrado{
+    border: 3px solid black;
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    background-color: green;
+    font-family: Arial, Helvetica, sans-serif;}
+
+
+.quadrado2{
+   position: absolute;
+   right: 0px ;
+   bottom: 0ox;
+   background-color: aqua;}
+
+    .imagem{
+        background: url('https://www.w3schools.com/images/w3schools_green.jpg') no-repeat;
+        width: 200ox; 
+        height: 200px;
+        display: block;
+        background-size: contain;}
+
+        .imagem:hover{
+            background-position: 0px 50px;
+            
+        }
+        
